@@ -1,0 +1,669 @@
+{
+ "maj": "2026-12-22T09:22:28+00:00",
+ "offres": [
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Goldman Sachs",
+   "poste": "2027 FICC & Equities (Sales & Trading) Seasonal/Off-Cycle",
+   "lieu": "Paris",
+   "lien": "https://higher.gs.com/roles/171438",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois Quantitative Algo Trading Rates",
+   "lieu": "Paris",
+   "lien": "https://www.welcometothejungle.com/en/companies/natixis/jobs/stage-6-mois-quantitative-algo-trading-rates-f-h_paris",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois Commodity Structured Finance Analyst",
+   "lieu": "Paris",
+   "lien": "https://www.welcometothejungle.com/en/companies/natixis/jobs/stage-6-mois-commodity-structured-finance-analyst-f-h_paris_NATIX_AK41xVL",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois SECM Solutions",
+   "lieu": "Paris",
+   "lien": "https://www.welcometothejungle.com/en-GB/companies/natixis/jobs/stage-6-mois-secm-solutions-f-h_paris",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "BNP Paribas",
+   "poste": "2027 Summer Analyst Internship Global Markets Sales & Trading",
+   "lieu": "Londres",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/2027-summer-analyst-internship-global-markets-sales-trading",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "BNP Paribas",
+   "poste": "Stage Assistant Sales Equity Derivatives",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-sales-equity-derivatives-h-f",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "BNP Paribas",
+   "poste": "Stage Assistant Sales Produits Structurés Cross Asset (desk instit France)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-sales-produits-structures-cross-asset-desk-instit-france-h-f-1",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "BNP Paribas",
+   "poste": "Stage Client Development Analyst Global Markets",
+   "lieu": "Paris",
+   "lien": "https://www.jobteaser.com/fr/job-offers/5d800519-bd09-42df-a401-337e1058fb8b-bnp-paribas-stage-client-development-analyst-global-markets-h-f",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "BNP Paribas",
+   "poste": "Stage Quantitative Research Quant Trading Team (6 mois)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-quantitative-research-quant-trading-team-h-f-6-mois",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Société Générale",
+   "poste": "Global Markets 2027 Summer Internship Rotational Programme (8 sem.)",
+   "lieu": "Londres",
+   "lien": "https://www.brightnetwork.co.uk/graduate-jobs/societe-generale/global-markets-2027-summer-internship-rotational-programme-8-weeks",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Société Générale",
+   "poste": "Assistant Sales (stage)",
+   "lieu": "Paris",
+   "lien": "https://www.jobteaser.com/da/job-offers/d8059397-4c14-4e1e-8c27-d2c110ec00f2-societe-generale-assistant-sales",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Crédit Agricole CIB",
+   "poste": "Assistant Trader",
+   "lieu": "Montrouge",
+   "lien": "https://www.jobteaser.com/da/job-offers/214e6795-e118-4a6d-8dac-dc02d10a78ac-credit-agricole-cib-assistant-trader-h-f",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Crédit Agricole CIB",
+   "poste": "Assistant Sales",
+   "lieu": "Montrouge",
+   "lien": "https://www.efinancialcareers.com/jobs-France-Montrouge-Assistant_Sales_HF.id24542170",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Deutsche Bank",
+   "poste": "Graduate Programme IB Global Markets Sales/Trading/Structuring 2027",
+   "lieu": "Europe",
+   "lien": "https://www.jobteaser.com/fr/job-offers/5b5b2789-c5df-484d-bbf3-a0de5ec2aa22-deutsche-bank-deutsche-bank-graduate-programme-f-m-x-investment-bank-global-markets-sales-trading-structuring-2027",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Euronext",
+   "poste": "Financial Derivatives Intern",
+   "lieu": "Paris",
+   "lien": "https://www.euronext.com/en/about/careers/job-offers/r29078-france-financial-derivatives-intern",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Euronext",
+   "poste": "Institutional Derivatives Intern",
+   "lieu": "Paris",
+   "lien": "https://www.euronext.com/fr/about/careers/job-offers/r26783-france-institutional-derivatives-intern",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Flowdesk",
+   "poste": "Markets Algo Trader Intern",
+   "lieu": "Paris",
+   "lien": "https://apply.workable.com/flowdesk/jobs/view/C96B5F4781",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "(eFinancialCareers)",
+   "poste": "Equity Trading Analyst Internship",
+   "lieu": "Paris",
+   "lien": "https://www.efinancialcareers.com/jobs-France-Paris-Equity_Trading_Analyst_Internship.id24470952",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "(eFinancialCareers)",
+   "poste": "Equity Quant Intern",
+   "lieu": "Paris",
+   "lien": "https://www.efinancialcareers.com/jobs-France-Paris-Equity_Quant_Intern.id24353547",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "UBS",
+   "poste": "Global Markets Off-Cycle Internship 2027",
+   "lieu": "Paris",
+   "lien": "https://www.brightnetwork.co.uk/graduate-jobs/ubs/global-markets-off-cycle-internship-2027-paris",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Bank of America",
+   "poste": "Global Markets S&T 2027 Off-Cycle Analyst",
+   "lieu": "Paris",
+   "lien": "https://careers.bankofamerica.com/en-us/students/job-detail/14724/global-markets-sales-and-trading-2027-off-cycle-analyst-paris-paris-france",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "BNP Paribas",
+   "poste": "Stage Credit Repo Trading (6 mois)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-credit-repo-trading-h-f-6-mois",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Barclays",
+   "poste": "Sales, Trading and Structuring Off-Cycle Internship Programme 2027",
+   "lieu": "Milan",
+   "lien": "https://search.jobs.barclays/job/milan/sales-trading-and-structuring-off-cycle-internship-programme-2027-milan/13015/100128639424",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Intesa Sanpaolo",
+   "poste": "IMI CIB Fixed Income Trader Internship",
+   "lieu": "Milan",
+   "lien": "https://jobs.intesasanpaolo.com/job/Milano-IMI-CIB_Fixed-Income-Trader-Internship/1221069101",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Intesa Sanpaolo",
+   "poste": "I'M IN Graduate Program – Credit Trader",
+   "lieu": "Milan",
+   "lien": "https://jobs.intesasanpaolo.com/job/milan-i'm-in-graduate-program-credit-trader/1408881033/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "UniCredit",
+   "poste": "Structured Products Trading – Client Risk Management, stage curriculaire 6 mois",
+   "lieu": "Milan",
+   "lien": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Structured-Products-Trading-Client-Risk-Management-Curricular-Internship/70717",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Bank of America",
+   "poste": "Global Markets S&T 2027 Off-Cycle Analyst",
+   "lieu": "Milan",
+   "lien": "https://careers.bankofamerica.com/en-us/students/job-detail/15033/global-markets-sales-and-trading-2027-off-cycle-analyst-milan-milan-italy",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Morgan Stanley",
+   "poste": "2027 Fixed Income Off-Cycle Internship",
+   "lieu": "Milan",
+   "lien": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21630-2027-Fixed-Income-Off-Cycle-Internship-Milan/en-GB",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Natixis CIB",
+   "poste": "VIE 12 mois Structured Products Sales Analyst",
+   "lieu": "Milan",
+   "lien": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/v-i-e-12-months-structured-products-sales-analyst-f-m-milan_milan",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Société Générale",
+   "poste": "Cash Equity Sales Assistant (Bernstein), stage 6 mois, début 08/03/2027",
+   "lieu": "La Défense",
+   "lien": "https://careers.societegenerale.com/offres-d-emploi/cash-equity-sales-assistant-1817-fr",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois Ingénierie Financière Quantitative",
+   "lieu": "Paris",
+   "lien": "http://recrutement.bpce.fr/job/stage-6-mois-ingenierie-financiere-quantitative-f-h",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Crédit Agricole CIB",
+   "poste": "Stage Recherche Quantitative",
+   "lieu": "Montrouge",
+   "lien": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170466-4-recherche-quantitative-hf-reference--2026-117710--/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Oddo BHF",
+   "poste": "VIE Equity Research 12 mois, début avril 2027",
+   "lieu": "Londres",
+   "lien": "https://recrutement.altays-progiciels.com/oddo/fr/offres/vie-equity-research-london-2912481.html",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Citi",
+   "poste": "Markets Sales and Trading Full Time Analyst 2027 (CDI)",
+   "lieu": "Paris",
+   "lien": "https://jobs.citi.com/job/paris/markets-sales-and-trading-full-time-analyst-paris-france-2027/287/100093431904",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "HSBC",
+   "poste": "Stage Front Office Ingénierie Financière, S1 2027",
+   "lieu": "Courbevoie",
+   "lien": "https://apply.careers.hsbc.com/job/COURBEVOIE-Stage-en-Front-Office-Ing%C3%A9nierie-Financi%C3%A8re-%28fmd%29-92-92400/1379437957/",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Nomura",
+   "poste": "2027 Global Markets Structured Solution Sales Off-Cycle Internship",
+   "lieu": "Paris",
+   "lien": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1518-2027-Global-Markets-Structured-Solution-Sales-Off-Cycle-Internship-Paris/en-GB",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-21",
+   "boite": "Qube Research & Technologies",
+   "poste": "2027 Internship Quantitative Research and Trading",
+   "lieu": "Paris",
+   "lien": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Société Générale",
+   "poste": "Stage 6 mois Analyste IA Agentique – Automatisation de stratégies de trading, début 01/03/2027",
+   "lieu": "La Défense",
+   "lien": "https://careers.societegenerale.com/offres-d-emploi/analyste-ia-agentique-automatisation-de-strategies-de-trading-26000N87-fr",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Lazard",
+   "poste": "Stage 6 mois Analyste Produits Structurés et Alternatifs, début mars 2027",
+   "lieu": "Paris",
+   "lien": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6341",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Amundi",
+   "poste": "Stage 6 mois Gestion Synthétique ETF et Indiciels (swaps, delta one)",
+   "lieu": "Paris",
+   "lien": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170465-124-stagiaire-gestion-synthetique-etf-et-indiciels-hf-reference--2026-118322--/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "HSBC",
+   "poste": "Stage 6 mois Assistant Sales Derivatives Clearing Services",
+   "lieu": "Paris",
+   "lien": "https://portal.careers.hsbc.com/careers/job/563774612618116",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Crédit Agricole CIB",
+   "poste": "Stage 6 mois Assistant Quant AI (desk eFX)",
+   "lieu": "Montrouge",
+   "lien": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170466-4-assistant-quant-ai-hf-reference--2026-117725--/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois Quants XVA (outils quantitatifs, C#)",
+   "lieu": "Paris",
+   "lien": "https://recrutement.bpce.fr/job/stage-6-mois-quants-xva-developpement-doutils-quantitatifs-et-dassistants-intelligents-f-h",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois IT Quant Equity Pricing (C++)",
+   "lieu": "Paris",
+   "lien": "https://recrutement.bpce.fr/job/stage-6-mois-it-quant-equity-pricing-f-h",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Amundi",
+   "poste": "Stage 6 mois Quantitative Specialist ETF",
+   "lieu": "Paris",
+   "lien": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170465-124-stagiaire-quantitative-specialist---etf-hf-reference--2026-117930--/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Jump Trading",
+   "poste": "Stage 6 mois Campus Quantitative Researcher (M1/M2)",
+   "lieu": "Paris",
+   "lien": "https://www.jumptrading.com/hr/job?gh_jid=8059384",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Euronext",
+   "poste": "Stage 6 mois Quant Intern",
+   "lieu": "Paris",
+   "lien": "https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Quant-Intern_R28574",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Graduate Programme CIB Global Markets Trading (CDI)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-trading-f-h-2",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Graduate Programme CIB Global Markets Structuring (CDI)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-structuring-f-h-1",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Graduate Programme CIB Global Markets Structuring QIS (CDI)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-structuring-qis-f-h",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Graduate Programme CIB Global Markets Sales Trader (CDI)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-sales-trader-f-h",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Graduate Associate Programme 2027 Automated Market Making ETF",
+   "lieu": "Londres",
+   "lien": "https://group.bnpparibas/en/careers/job-offer/london-graduate-associate-programme-2027-automated-market-making-etf",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Long Term Internship 2027 Market Risk",
+   "lieu": "Londres",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/london-long-term-internship-2027-market-risk-intern",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Stage Analyste Risque de Marché sur Actions",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-risque-de-marche-sur-actions-h-f-1",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "JP Morgan",
+   "poste": "2027 Global Markets Off-Cycle Internship",
+   "lieu": "Paris",
+   "lien": "https://nextraise.ai/jobs/2027-commercial-investment-banking-global-markets-off-cycle-internship-paris-at-c3e53aa0f85c",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Morgan Stanley",
+   "poste": "2027 Institutional Equities Off-Cycle Internship",
+   "lieu": "Paris",
+   "lien": "https://fr.trabajo.org/offre-4025-63e898a8af7e4079ad81a51f40c9d8de",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Crédit Agricole CIB",
+   "poste": "Stage Assistant Structureur",
+   "lieu": "Montrouge",
+   "lien": "https://www.welcometothejungle.com/fr/companies/credit-agricole-cib/jobs/assistant-structureur-h-f_montrouge",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Société Générale",
+   "poste": "Stage Ingénieur Produits Structurés",
+   "lieu": "La Défense",
+   "lien": "https://www.jobteaser.com/da/job-offers/c67aec84-08ef-4e88-aaa4-99f3869b9b35-societe-generale-ingenieur-produits-structures",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Société Générale",
+   "poste": "Stage Assistant Sales Large Retail Cross Asset Solutions",
+   "lieu": "La Défense",
+   "lien": "https://www.jobteaser.com/da/job-offers/1ade31b3-ec4e-492f-9551-7779ca07ae19-societe-generale-assistant-sales-large-retail-cross-asset-solutions",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "La Banque Postale",
+   "poste": "Stage Assistant Vendeur Salle des marchés",
+   "lieu": "Paris",
+   "lien": "https://www.labanquepostale.com/candidats/offres-d-emploi/nos-offres-d-emploi.job-5489.html/stage---assistantvendeurhf.html",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Amundi",
+   "poste": "Stage 6 mois Gestion Solutions Structurées et Blended Finance",
+   "lieu": "Paris",
+   "lien": "https://www.finwiz.fr/offres/amundi-stage-gestion-solutions-structurees-et-blended-finance-h-f-07f33b9b-a147-4b79-9362-ce9c99dfeed5",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Amundi",
+   "poste": "Stage 6 mois Gestion Sous Mandat Assistant Gérant",
+   "lieu": "Paris",
+   "lien": "https://www.finwiz.fr/offres/amundi-stage-gestion-sous-mandat-assistant-gerant-h-f-0af25b3c-49be-47ba-a3e1-669330e081c1",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Amundi",
+   "poste": "Stage 6 mois Ingénierie Financière",
+   "lieu": "Île-de-France",
+   "lien": "https://www.finwiz.fr/offres/amundi-stage-ingenierie-financiere-h-f-9b157caa-2442-451f-8cc4-59150b00c746",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BPCE",
+   "poste": "Stage 6 mois Assistant Investissements Fixed Income",
+   "lieu": "Paris",
+   "lien": "https://www.finwiz.fr/offres/bpce-stage-6-mois-assistant-investissements-fixed-income-f-h-ea2ee665-c41b-4e1e-9545-232fa0503b45",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Oddo BHF",
+   "poste": "VIE Junior Portfolio Manager",
+   "lieu": "Luxembourg",
+   "lien": "https://www.finwiz.fr/offres/oddo-bhf-vie-junior-portfolio-manager-luxembourg-c59f2a3d-f772-4a15-82dd-63368317114a",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Euronext",
+   "poste": "Stage 6 mois Quant Analyst Intern",
+   "lieu": "Paris",
+   "lien": "https://www.finwiz.fr/offres/euronext-quant-analyst-intern-8b8d60d8-f283-4225-b999-4d39df449ef4",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "HSBC",
+   "poste": "Stage 6 mois Recherche en Macroéconomie",
+   "lieu": "Paris",
+   "lien": "https://www.finwiz.fr/offres/hsbc-stage-recherche-en-macroeconomie-f-m-d-c1b42095-8bfb-49a5-94fe-8da031e4b39b",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois Analyste Quantitatif Risques",
+   "lieu": "Paris",
+   "lien": "https://www.welcometothejungle.com/en/companies/natixis/jobs/stage-6-mois-analyste-quantitatif-risques-f-h_paris_NATIX_WRR20z",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Barclays",
+   "poste": "Sales, Trading and Structuring Graduate Programme 2027",
+   "lieu": "Londres",
+   "lien": "https://search.jobs.barclays/job/london/sales-trading-and-structuring-graduate-programme-2027-london/13015/100425237424",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Citi",
+   "poste": "Markets Quantitative Analysis Off-Cycle Placement 2027",
+   "lieu": "Londres",
+   "lien": "https://jobs.citi.com/job/london/markets-quantitative-analysis-off-cycle-placement-london-uk-2027/287/100035343712",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "UBS",
+   "poste": "2027 Off-Cycle Internship Investment Bank Quants",
+   "lieu": "Londres",
+   "lien": "https://targetjobs.co.uk/jobs/2027-cycle-internship-investment-bank-quants-240697",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Morgan Stanley",
+   "poste": "2027 Quantitative Finance Off-Cycle Internship",
+   "lieu": "Londres",
+   "lien": "https://targetjobs.co.uk/jobs/2027-quantitative-finance-cycle-internship-247549",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "IMC",
+   "poste": "Graduate Trader (CDI), intégration février ou août 2027",
+   "lieu": "Amsterdam",
+   "lien": "https://www.imc.com/eu/careers/jobs/4667815101",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Optiver",
+   "poste": "Quantitative Trading Internship 2027",
+   "lieu": "Amsterdam",
+   "lien": "https://www.optiver.com/join-us/jobs/trading/amsterdam/quantitative-trading-internship-2027-start/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Crédit Agricole CIB",
+   "poste": "VIE Quantitative Research Analyst",
+   "lieu": "Singapour",
+   "lien": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/1478-170466-4-quantitative-research-analyst-mf-reference--2026-118099--/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "UniCredit",
+   "poste": "Client Risk Management – Strategic Portfolio and Securitization, stage curriculaire",
+   "lieu": "Milan",
+   "lien": "https://careers.unicredit.eu/it_IT/jobsuche/JobDetail/CURRICULAR-INTERNSHIP-Client-Risk-Management-Strategic-Portfolio-and-Securitization/87226",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Intesa Sanpaolo",
+   "poste": "I'M IN Graduate Program – Investors Analyst",
+   "lieu": "Milan",
+   "lien": "https://jobs.intesasanpaolo.com/job/milan-i'm-in-graduate-program-investors-analyst/1411122033/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "Intesa Sanpaolo",
+   "poste": "FX Options Trader (CDI)",
+   "lieu": "Milan",
+   "lien": "https://jobs.intesasanpaolo.com/job/Milan-FX-Options-Trader/1435247833/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BRED Banque Populaire",
+   "poste": "Stage Assistant Sales Trader FX/IRD",
+   "lieu": "Paris",
+   "lien": "https://www.welcometothejungle.com/fr/companies/bred-banque-populaire/jobs/stage-assistant-sales-trader-fx-ird-f-h_paris-12e-arrondissement",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Stage Assistant Inventory Management Trading",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-inventory-management-trading-h-f",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Stage Recherche en Stratégie Systématique Markets 360",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-recherche-en-strategie-systematique-markets-360-h-f",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Stage Assistant Sales Produits Structurés Privalto (6 mois)",
+   "lieu": "Paris",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-sales-produits-structures-privalto-h-f-6-mois",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-22",
+   "boite": "BNP Paribas",
+   "poste": "Global Markets Equity Derivatives Sales Internship",
+   "lieu": "Milan",
+   "lien": "https://group.bnpparibas/en/careers/job-offer/bnp-paribas-corporate-institutional-banking-global-markets-equity-derivatives-sales-internship-2",
+   "statut": "fermée"
+  }
+ ]
+}
