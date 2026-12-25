@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T07:01:50+00:00",
+ "maj": "2026-12-25T07:01:46+00:00",
  "offres": [
   {
    "date_vue": "2026-12-21",
@@ -383,7 +383,7 @@
    "poste": "Graduate Programme CIB Global Markets Trading (CDI)",
    "lieu": "Paris",
    "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-trading-f-h-2",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-22",
@@ -391,7 +391,7 @@
    "poste": "Graduate Programme CIB Global Markets Structuring (CDI)",
    "lieu": "Paris",
    "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-structuring-f-h-1",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-22",
@@ -399,7 +399,7 @@
    "poste": "Graduate Programme CIB Global Markets Structuring QIS (CDI)",
    "lieu": "Paris",
    "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-structuring-qis-f-h",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-22",
@@ -407,7 +407,7 @@
    "poste": "Graduate Programme CIB Global Markets Sales Trader (CDI)",
    "lieu": "Paris",
    "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-cib-global-markets-paris-sales-trader-f-h",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-22",
@@ -1263,6 +1263,246 @@
    "poste": "2027 Global Markets Graduate Analyst Structuring",
    "lieu": "non précisé",
    "lien": "https://group.bnpparibas/en/careers/job-offer/2027-global-markets-graduate-analyst-structuring",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Point72",
+   "poste": "Stage 6 mois Quantitative Researcher Intern",
+   "lieu": "Paris",
+   "lien": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Millennium",
+   "poste": "2027 Quantitative Researcher Intern",
+   "lieu": "Paris",
+   "lien": "https://capd.mit.edu/jobs/millennium-management-llc-2027-quantitative-researcher-intern-paris/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Man Group",
+   "poste": "2027 Systematic Quant Researcher Internship (6 mois, off-cycle)",
+   "lieu": "Londres",
+   "lien": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Morgan Stanley",
+   "poste": "2027 Quantitative Finance Off-Cycle Internship",
+   "lieu": "Paris",
+   "lien": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21635-2027-Quantitative-Finance-Off-Cycle-Internship-Paris/en-GB",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Société Générale",
+   "poste": "Equity Derivatives and Financing Sales Trainee",
+   "lieu": "Stockholm",
+   "lien": "https://www.jorb.ai/signup#ref=prog-roles&firm=societe-generale&job=6b2ae18f517f77f7a11733e6",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Euronext",
+   "poste": "Index Structurer (marché italien)",
+   "lieu": "Paris",
+   "lien": "https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Index-Structurer_R28601",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "RELX",
+   "poste": "Junior Quant Analyst Intern – EU Carbon Markets",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=RELX&country=FR#carbon",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "StoneX",
+   "poste": "Stage 6 mois Institutional Securities Debt Capital Markets",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=StoneX&country=FR#dcm",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "iBanFirst",
+   "poste": "Stage FX Sales Executive",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=Ibanfirst&country=FR#fx",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Bank of America",
+   "poste": "Global Quantitative Research 2027 Off-Cycle Analyst",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=Bank%20of%20America&country=FR#quant-research",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Tower Research Capital",
+   "poste": "Quantitative Developer Intern",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=Tower%20Research%20Capital&country=FR#quant-dev",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Société Générale",
+   "poste": "Stage Trésorier",
+   "lieu": "La Défense",
+   "lien": "https://careers.societegenerale.com/offres-d-emploi/tresorier-26000L0R-fr",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Société Générale",
+   "poste": "1 stage en 1 jour – Assistant Trader",
+   "lieu": "La Défense",
+   "lien": "https://careers.societegenerale.com/offres-d-emploi/1-stage-en-1-jour-assistant-trader-26000IMH-fr",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Société Générale",
+   "poste": "1 stage en 1 jour – Analyste Quantitatif",
+   "lieu": "La Défense",
+   "lien": "https://careers.societegenerale.com/offres-d-emploi/1-stage-en-1-jour-analyste-quantitatif-26000IMP-fr",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Goldman Sachs",
+   "poste": "2027 FICC and Equities Quantitative Strats Internship",
+   "lieu": "Londres",
+   "lien": "https://higher.gs.com/roles/175424",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Barclays",
+   "poste": "Quantitative Finance Associate Off Cycle Internship Programme 2027",
+   "lieu": "Londres",
+   "lien": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Quantitative-Finance-Associate-Off-Cycle-Internship-Programme-2027-London_JR-0000124685",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Morgan Stanley",
+   "poste": "2027 Institutional Equities Trading Off-Cycle Internship",
+   "lieu": "Londres",
+   "lien": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21615-2027-Institutional-Equities-Trading-Off-Cycle-Internship-London/en-GB",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "JP Morgan",
+   "poste": "2027 Equity Research Off-Cycle Internship (mars à mai)",
+   "lieu": "Londres",
+   "lien": "https://www.efinancialcareers.com/jobs-UK-London-2027_-_Equity_Research_-_Off-Cycle_Internship_Program_-_London_March-May.id25071659",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "DRW",
+   "poste": "Quantitative Trading Analyst Intern",
+   "lieu": "Londres",
+   "lien": "https://job-boards.greenhouse.io/drweng/jobs/7957243",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "DRW",
+   "poste": "Quantitative Research Intern",
+   "lieu": "Londres",
+   "lien": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "SmartestEnergy",
+   "poste": "Graduate Trading Scheme",
+   "lieu": "Londres",
+   "lien": "https://www.jorb.ai/signup#ref=prog-roles&firm=smartestenergy&job=6b06d5620a65a202ecafb428",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Vitol",
+   "poste": "Early Careers 2027 – Commercial Analyst",
+   "lieu": "Londres",
+   "lien": "https://www.jorb.ai/signup#ref=prog-roles&firm=vitol&job=6b194e504d6b1aff79c2470a",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Crédit Agricole CIB",
+   "poste": "VIE Sales – Software Developer",
+   "lieu": "Hong Kong",
+   "lien": "https://www.finwiz.fr/offres/credit-agricole-cib-sales-software-developer-h-f-vie-0dca55dd-da3c-4fc3-9a3e-32cbec0a6bd5",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Crédit Agricole Personal Finance & Mobility",
+   "poste": "VIE ALM & Structured Funding Analyst (titrisation et dérivés)",
+   "lieu": "Portugal",
+   "lien": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/1478-170464-138-vie-alm-et-structured-funding-analyst-securitisation-et-derivatives-hf-reference--2026-117181--/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Natixis CIB",
+   "poste": "VIE 12 mois Sales Assistant",
+   "lieu": "Milan",
+   "lien": "https://recrutement.natixis.com/job/v-i-e-12-months-sales-assistant-f-m-milan",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Intesa Sanpaolo",
+   "poste": "Stage 6 mois Global Markets Internship (FX, taux, matières premières)",
+   "lieu": "Milan",
+   "lien": "https://freehire.me/jobs/global-markets-internship-intesa-sanpaolo-wtik3u5l",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Natixis CIB",
+   "poste": "VIE 12 mois Credit Flow Sales (Investment Grade et High Yield)",
+   "lieu": "Milan",
+   "lien": "https://www.jobleads.com/it/job/v-i-e-12-months-credit-flow-sales-f-m-milan--milano--e9f353b66f16b6d7dc98c247acf70d60b",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Intesa Sanpaolo",
+   "poste": "IMI CIB Government Bonds Trading, stage extracurriculaire",
+   "lieu": "Milan",
+   "lien": "https://it.wizbii.com/company/intesa-sanpaolo/job/imi-cib-governments-bonds-trading-stage-extracurriculare",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Deutsche Bank",
+   "poste": "Internship Risk Management",
+   "lieu": "Milan",
+   "lien": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship--Risk-Management--f-m-x-_R0451704",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-25",
+   "boite": "Bank of America",
+   "poste": "Prime Financing 2027 1-Year Placement Analyst",
+   "lieu": "Londres",
+   "lien": "https://careers.bankofamerica.com/en-us/students/job-detail/14762/prime-financing-2027-1-year-placement-analyst-london-london-united-kingdom",
    "statut": "fermée"
   }
  ]
