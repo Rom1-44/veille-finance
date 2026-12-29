@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T07:01:24+00:00",
+ "maj": "2026-12-29T07:02:30+00:00",
  "offres": [
   {
    "date_vue": "2026-12-21",
@@ -1671,6 +1671,166 @@
    "poste": "Sales Internship UK Risk Solutions 2027",
    "lieu": "Londres",
    "lien": "https://app.the-trackr.com/programme/6ay53jm3g7/sales-internship-uk-risk-solutions",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Boussard & Gavaudan",
+   "poste": "Macro Execution Trader – Rates & Cross-Asset (temps plein, 1 à 4 ans d'expérience, juniors exceptionnels acceptés)",
+   "lieu": "Paris",
+   "lien": "https://www.boussard-gavaudan.com/fr/carrieres/48/macro-execution-trader-rates-and-cross-asset-hedge-fund",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Keyrock",
+   "poste": "Quantitative Analyst Intern, market making crypto HFT (environ 6 mois), début 01/03/2027",
+   "lieu": "Bruxelles",
+   "lien": "https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "UniCredit",
+   "poste": "Structured Equity & Credit Financing Trading, stage curriculaire",
+   "lieu": "Milan",
+   "lien": "https://www.the-inroad.com/opportunities?q=UniCredit&country=IT#structured-financing-trading",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "UniCredit",
+   "poste": "Stage Private Investors Structuring – Client Risk Management",
+   "lieu": "Milan",
+   "lien": "https://www.the-inroad.com/opportunities?q=UniCredit&country=IT#private-investors-structuring",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Natixis CIB",
+   "poste": "Stage 6 mois Fixed Income Sales Support – Shareholder Network Monitoring",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=Natixis&country=FR#fixed-income-sales-support",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Deutsche Bank",
+   "poste": "Stage Structured Finance Sales",
+   "lieu": "Paris",
+   "lien": "https://www.ziprecruiter.fr/jobs/623447075-structured-finance-sales-intern-f-m-x-a-deutsche-bank",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "CFM",
+   "poste": "Stage Outcome-Guided Financial Reasoning to Predict the Markets (IA et marchés)",
+   "lieu": "Paris",
+   "lien": "https://www.eurotoptech.com/jobs/preview/internship-outcome-guided-financial-reasoning-to-predict-the-markets-capital-fund-management-paris-2517685",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "EDF Trading",
+   "poste": "Optimisation and Trading Analyst Intern (Short-Term Power Markets)",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=EDF%20Trading&country=FR#short-term-power",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Candriam",
+   "poste": "Stage Fund Analyst – External Multi Management",
+   "lieu": "Paris",
+   "lien": "https://jobs.candriam.com/job/job-fund-analyst-external-multi-management-intern-f-m_431.aspx",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Citadel",
+   "poste": "Investment & Trading Intern Europe",
+   "lieu": "Amsterdam ou autres villes",
+   "lien": "https://www.citadel.com/?p=36368",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "IMC",
+   "poste": "Quantitative Trader Intern",
+   "lieu": "Amsterdam",
+   "lien": "https://www.imc.com/eu/careers/jobs/4936262101",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "IMC",
+   "poste": "Trader Intern",
+   "lieu": "Amsterdam",
+   "lien": "https://www.imc.com/us/careers/jobs/4939846101",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "APG",
+   "poste": "Quant Asset Management Intern",
+   "lieu": "Amsterdam",
+   "lien": "https://freehire.me/jobs/quant-asset-management-intern-n3whfxg5",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Danske Commodities",
+   "poste": "Quantitative Analyst, modélisation du marché intraday de l'électricité (temps plein, profil jeune diplômé)",
+   "lieu": "Aarhus",
+   "lien": "https://www.tradermath.org/firms/danske-commodities/jobs/quantitative-analyst-for-intraday-power-market-modelling-in-aarhus-31b550",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "CVC",
+   "poste": "Liquid Credit Off-Cycle Internship, second semestre 2027",
+   "lieu": "Londres",
+   "lien": "https://www.the-inroad.com/opportunities?q=CVC&country=UK#liquid-credit",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Partners Group",
+   "poste": "Intern Liquid Credit Research (6 à 12 mois)",
+   "lieu": "Londres",
+   "lien": "https://www.partnersgroup.com/en/careers/open-positions/job-details/16237",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Keyrock",
+   "poste": "DeFi Quant Trader Intern (Digital Assets Market Making)",
+   "lieu": "Bruxelles ou Londres",
+   "lien": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Mediobanca",
+   "poste": "Stage Junior Risk Analyst (Mediobanca SGR)",
+   "lieu": "Milan",
+   "lien": "https://www.the-inroad.com/opportunities?q=Mediobanca%20SGR&country=IT#risk",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Wincent",
+   "poste": "Quantitative Research Internship (7 semaines), été 2027",
+   "lieu": "Bratislava",
+   "lien": "https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-29",
+   "boite": "Marex",
+   "poste": "Stage Financial Products Sales",
+   "lieu": "Milan",
+   "lien": "https://www.the-inroad.com/opportunities?q=Marex&country=IT#financial-products-sales",
    "statut": "fermée"
   }
  ]
