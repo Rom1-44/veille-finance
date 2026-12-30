@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:02:30+00:00",
+ "maj": "2026-12-30T07:02:01+00:00",
  "offres": [
   {
    "date_vue": "2026-12-21",
@@ -287,7 +287,7 @@
    "poste": "2027 Global Markets Structured Solution Sales Off-Cycle Internship",
    "lieu": "Paris",
    "lien": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1518-2027-Global-Markets-Structured-Solution-Sales-Off-Cycle-Internship-Paris/en-GB",
-   "statut": "à vérifier"
+   "statut": "ouverte (vérifiée)"
   },
   {
    "date_vue": "2026-12-21",
@@ -719,7 +719,7 @@
    "poste": "2027 Global Markets Rates Structuring Off-Cycle Internship",
    "lieu": "Paris",
    "lien": "https://bebee.com/fr/jobs/2027-global-markets-rates-structuring-off-cycle-internship-paris-nomura-global-campus--ss-fr-189yk76",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-23",
@@ -727,7 +727,7 @@
    "poste": "2027 Global Markets Rates Sales Off-Cycle Internship (6 mois)",
    "lieu": "Paris",
    "lien": "https://bebee.com/fr/jobs/2027-global-markets-rates-sales-6-month-off-cycle-internship-paris-nomura-global-campus--ss-fr-1hnh4nh",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-23",
@@ -903,15 +903,7 @@
    "poste": "2027 FICC & Equities (Sales & Trading) Off-Cycle, début août ou septembre 2027",
    "lieu": "Stockholm",
    "lien": "https://www.jorb.ai/signup#ref=prog-roles&firm=goldman-sachs&job=6b252c8b53812972accfd7a1",
-   "statut": "à vérifier"
-  },
-  {
-   "date_vue": "2026-12-23",
-   "boite": "Nomura",
-   "poste": "2027 Global Markets Off-Cycle Internship",
-   "lieu": "Madrid",
-   "lien": "https://www.jorb.ai/signup#ref=prog-roles&firm=nomura&job=6b2446ec351bcfe86b75b62c",
-   "statut": "à vérifier"
+   "statut": "ouverte (vérifiée)"
   },
   {
    "date_vue": "2026-12-23",
@@ -1191,7 +1183,7 @@
    "poste": "2027 FICC & Equities (Sales & Trading) Off-Cycle",
    "lieu": "Francfort",
    "lien": "https://jobortunity.ai/trackers/eu-finance-tracker-off-cycle-internships#goldman-frankfurt",
-   "statut": "à vérifier"
+   "statut": "ouverte (vérifiée)"
   },
   {
    "date_vue": "2026-12-24",
@@ -1527,7 +1519,7 @@
    "poste": "2027 FICC & Equities (Structuring) Seasonal/Off-Cycle",
    "lieu": "Londres",
    "lien": "https://freehire.me/jobs/2027-emea-london-ficc-equities-structuring-seasonal-off-cycle-internship-goldman-sachs-i2du3co5",
-   "statut": "à vérifier"
+   "statut": "ouverte (vérifiée)"
   },
   {
    "date_vue": "2026-12-28",
@@ -1831,6 +1823,182 @@
    "poste": "Stage Financial Products Sales",
    "lieu": "Milan",
    "lien": "https://www.the-inroad.com/opportunities?q=Marex&country=IT#financial-products-sales",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "LexiFi",
+   "poste": "Quantitative Analyst, pricing et calibration de produits dérivés (temps plein, débutant à 3 ans d'expérience)",
+   "lieu": "Paris",
+   "lien": "https://www.lexifi.com/careers/quantitative_analyst/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "EDF Trading",
+   "poste": "Stage Battery Optimisation Analysis Intern",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=EDF%20Trading&country=FR#battery-optimisation",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Deutsche Bank",
+   "poste": "Stage Credit Sales",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=Deutsche%20Bank&country=FR#credit-sales",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Casden Banque Populaire",
+   "poste": "Analyste Risques de marché et Investissements (CDI)",
+   "lieu": "Champs-sur-Marne",
+   "lien": "http://recrutement.bpce.fr/job/analyste-risques-de-marche-investissements-f-h",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Kepler Cheuvreux",
+   "poste": "Stage Equity Research Analyst Autos et Utilities",
+   "lieu": "Paris",
+   "lien": "https://www.the-inroad.com/opportunities?q=Kepler%20Cheuvreux&country=FR#equity-research-autos",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Boussard & Gavaudan",
+   "poste": "Junior Equity Trader (CDI)",
+   "lieu": "Paris",
+   "lien": "https://www.boussard-gavaudan.com/fr/carrieres/42/junior-equity-trader-hedge-fund",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Edmond de Rothschild",
+   "poste": "Stage Risk Management (fonds OPCVM et alternatifs)",
+   "lieu": "Luxembourg",
+   "lien": "https://fyntraq.io/offers/stage-risk-management-edmond-de-rothschild-luxembourg-efa4e6762a5ca9f98acfc85c12a16d51d3c90fa1fead45e319f4d09173dec3da",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Goldman Sachs",
+   "poste": "2027 FICC & Equities (Sales & Trading) Seasonal/Off-Cycle",
+   "lieu": "Copenhague",
+   "lien": "https://higher.gs.com/roles/189444",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "JP Morgan",
+   "poste": "2027 Global Markets Off-Cycle Internship, départs chaque trimestre",
+   "lieu": "Londres",
+   "lien": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788236",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "BNP Paribas",
+   "poste": "VIE 24 mois Valuation and Model Risk Analyst (Global Markets)",
+   "lieu": "Tokyo",
+   "lien": "https://group.bnpparibas/emploi-carriere/offre-emploi/vie-valuation-and-model-risk-analyst-tokyo-h-f-1",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "NORDEN",
+   "poste": "FFA Trader, dérivés de fret (temps plein, sans expérience de trading exigée)",
+   "lieu": "Copenhague",
+   "lien": "https://fyntraq.io/offers/ffa-trader-norden-copenhagen-f22de4bde21845f7cc405df50597fa06eb0b8e270342c181e42684645dee158f",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Danske Commodities",
+   "poste": "Short-term Gas Trader (temps plein, jeunes diplômés acceptés)",
+   "lieu": "Aarhus",
+   "lien": "https://fyntraq.io/offers/short-term-gas-trader-danske-commodities-aarhus-7d721d86160420ec74f953313f0d1b945ac8baa907c1494df33b4b41dddfc4c5",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "DWS",
+   "poste": "2027 P.A.C.E. Graduate Program Risk (2 ans)",
+   "lieu": "Luxembourg",
+   "lien": "https://fyntraq.io/offers/2027-dws-p-a-c-e-graduate-program-risk-luxembourg-dws-luxembourg-bcaecc9d6366e6d5d9e45c1aec615909795492d2469e305788870c5515f1467a",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "IMC",
+   "poste": "Macro Analyst Intern",
+   "lieu": "Amsterdam",
+   "lien": "https://www.the-inroad.com/opportunities?q=IMC&country=NL#macro-analyst",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Van Lanschot Kempen",
+   "poste": "Quant Analyst Internship",
+   "lieu": "Amsterdam",
+   "lien": "https://www.the-inroad.com/opportunities?q=Van%20Lanschot%20Kempen&country=NL#quant-analyst",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "CRISIL",
+   "poste": "Stage Traded Risk",
+   "lieu": "Londres",
+   "lien": "https://www.the-inroad.com/opportunities?q=CRISIL&country=UK#traded-risk",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Snam",
+   "poste": "Stage Financial & Commodity Risk Control",
+   "lieu": "Milan",
+   "lien": "https://www.the-inroad.com/opportunities?q=Snam&country=IT#commodity-risk",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "UniCredit",
+   "poste": "Stage Business Development – Client Risk Management",
+   "lieu": "Milan",
+   "lien": "https://www.the-inroad.com/opportunities?q=UniCredit&country=IT#crm-business-development",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "Boussard & Gavaudan",
+   "poste": "Junior Equity Financing & Trading Analyst",
+   "lieu": "Paris",
+   "lien": "https://www.boussard-gavaudan.com/fr/carrieres/46/junior-equity-financing-and-trading-analyst-hedge-fund",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "HSBC",
+   "poste": "Markets Treasury Trader Junior (CDD 7 mois)",
+   "lieu": "Paris",
+   "lien": "https://www.welcometothejungle.com/en/companies/hsbc/jobs/cdd-markets-treasury-trader-junior-f-m-d_paris",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "JP Morgan",
+   "poste": "2027 Global Markets Off-Cycle Internship",
+   "lieu": "Francfort",
+   "lien": "https://www.joinrs.com/en/jobs/4448792",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2026-12-30",
+   "boite": "BNP Paribas",
+   "poste": "2027 Global Markets Graduate Analyst Sales",
+   "lieu": "Londres",
+   "lien": "https://group.bnpparibas/en/careers/job-offer/2027-global-markets-graduate-analyst-sales",
    "statut": "fermée"
   }
  ]
