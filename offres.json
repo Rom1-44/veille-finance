@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T07:02:14+00:00",
+ "maj": "2027-01-01T07:01:50+00:00",
  "offres": [
   {
    "date_vue": "2026-12-21",
@@ -1279,7 +1279,7 @@
    "poste": "2027 Systematic Quant Researcher Internship (6 mois, off-cycle)",
    "lieu": "Londres",
    "lien": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
-   "statut": "à vérifier"
+   "statut": "fermée"
   },
   {
    "date_vue": "2026-12-25",
@@ -1559,7 +1559,7 @@
    "poste": "2027 Investment Management Off-Cycle Internship Parametric EMEA",
    "lieu": "Paris",
    "lien": "https://paris.fr.expertini.com/job/2027-investment-management-off-cycle-internship-parametric-emea-paris-paris-morgan-stanley-636081777157546868/amp/",
-   "statut": "ouverte (vérifiée)"
+   "statut": "à vérifier"
   },
   {
    "date_vue": "2026-12-28",
@@ -2167,6 +2167,126 @@
    "poste": "Associate EU IG Credit (CDI)",
    "lieu": "Paris",
    "lien": "https://apply.careers.hsbc.com/job/PARIS-Associate%2C-EU-IG-Credit-%28fmd%29-75-75116/1358791457/",
+   "statut": "fermée"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Covéa Finance",
+   "poste": "Stage 6 mois Assistant Gérant OPC Taux, début avril 2027",
+   "lieu": "Paris",
+   "lien": "https://coveafinance-recrute.talent-soft.com/offre-de-emploi/emploi-stagiaire-assistant-gerant-opc-taux-h-f_1338.aspx",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Financière Tiepolo",
+   "poste": "Stage 6 mois Assistant Gestion Collective / Data",
+   "lieu": "Paris",
+   "lien": "https://tiepolo.fr/presentation/nous-rejoindre/?offre=assistant-gestion-collective-data",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Clearstream (Deutsche Börse)",
+   "poste": "Junior Securities Lending Trader (temps plein, 0 à 1 an d'expérience)",
+   "lieu": "Londres",
+   "lien": "https://careers.deutsche-boerse.com/offer/junior-securities-lending-trader/c3d2795f-79c9-4616-992d-80c97d75e1b8",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Old Mission",
+   "poste": "Quantitative Trader 2027 Graduate Program, début août 2027",
+   "lieu": "Londres",
+   "lien": "https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Jane Street",
+   "poste": "Quantitative Trader New Grad (temps plein)",
+   "lieu": "Londres",
+   "lien": "https://www.janestreet.com/join-jane-street/apply/8415898002?gh_jid=8415898002",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "iSAM",
+   "poste": "Junior Execution Quant (temps plein)",
+   "lieu": "Londres",
+   "lien": "https://job-boards.eu.greenhouse.io/isam/jobs/5057970101",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Five Rings",
+   "poste": "Campus Full Time 2027 Quantitative Trader",
+   "lieu": "Londres",
+   "lien": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5255367008",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Da Vinci Derivatives",
+   "poste": "Graduate Quant, trader, chercheur ou développeur (temps plein)",
+   "lieu": "Amsterdam",
+   "lien": "https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4046970101",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Graviton Research Capital",
+   "poste": "Quantitative Researcher 2027 Graduates (temps plein)",
+   "lieu": "Amsterdam ou Londres",
+   "lien": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Qminers",
+   "poste": "Junior Quant Researcher",
+   "lieu": "Prague",
+   "lien": "https://qminers.com/en/hiring/junior-quant-researcher",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "BlockTech",
+   "poste": "Junior Quantitative Trader, crypto",
+   "lieu": "Amsterdam",
+   "lien": "https://jobs.ashbyhq.com/blocktech/b62d71ac-b0c1-4383-8d9a-a687a4a723e3",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "SmartestEnergy",
+   "poste": "Spot Trader, énergie",
+   "lieu": "Londres",
+   "lien": "https://smartestenergy.teamtailor.com/jobs/8905315-spot-trader",
+   "statut": "ouverte (vérifiée)"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Vanguard",
+   "poste": "ISG Economics & Markets Internship, contrat de 12 mois",
+   "lieu": "Londres",
+   "lien": "https://www.the-inroad.com/opportunities?q=Vanguard&country=UK#isg-economics-markets",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Alienor Capital",
+   "poste": "Analyste Actions & Obligations (stage ou CDD)",
+   "lieu": "Bordeaux",
+   "lien": "https://alienorcapital.com/poste/analyste-actions-obligations-stage-ou-alternance-h-f/",
+   "statut": "à vérifier"
+  },
+  {
+   "date_vue": "2027-01-01",
+   "boite": "Société Générale",
+   "poste": "Stage 6 mois Analyste Risques de Marché",
+   "lieu": "La Défense",
+   "lien": "https://www.welcometothejungle.com/fr/companies/societe-generale/jobs/analyste-risques-de-marche_la-defense_SG_J5O7z9Q",
    "statut": "fermée"
   }
  ]
